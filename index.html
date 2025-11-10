@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BudgetBooks @ UJ — Draft Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --orange:#F28C28;
+      --charcoal:#222222;
+      --muted:#777777;
+      --bg:#FAFAFA;
+      --card:#FFFFFF;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:'Open Sans',system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial,sans-serif;margin:0;color:var(--charcoal);background:var(--bg);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    header{background:linear-gradient(180deg,rgba(242,140,40,0.06),transparent);border-bottom:1px solid rgba(0,0,0,0.04)}
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+    /* Navbar */
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:8px;background:var(--orange);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-family:'Poppins',sans-serif}
+    .brand h1{font-size:18px;margin:0}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    nav a.button{background:var(--orange);color:white;padding:10px 14px;border-radius:8px;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:center;padding:40px 0}
+    .hero h2{font-family:'Poppins',sans-serif;font-size:40px;margin:0 0 12px}
+    .hero p{margin:0 0 20px;color:var(--muted);line-height:1.5}
+    .cta{display:flex;gap:12px}
+    .cta .primary{background:var(--orange);color:white;padding:12px 18px;border-radius:10px;font-weight:600}
+    .cta .ghost{padding:12px 18px;border-radius:10px;border:1px solid rgba(0,0,0,0.08)}
+    .hero-card{background:var(--card);border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    .hero-card img{width:100%;border-radius:8px;display:block}
+
+    /* Services */
+    section{padding:40px 0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:18px;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,0.04);text-align:center}
+    .card .icon{width:56px;height:56px;border-radius:10px;background:rgba(242,140,40,0.12);display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px;font-weight:700;color:var(--orange)}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Why choose us */
+    .why{display:grid;grid-template-columns:1fr 300px;gap:24px;align-items:center}
+    .why ul{list-style:none;padding:0;margin:0}
+    .why li{display:flex;gap:12px;margin-bottom:12px;align-items:flex-start}
+    .why .dot{width:36px;height:36px;border-radius:50%;background:var(--orange);color:white;display:flex;align-items:center;justify-content:center;font-weight:700}
+
+    /* About */
+    .about{display:flex;gap:20px;align-items:center}
+    .avatar{width:140px;height:140px;border-radius:999px;background:linear-gradient(180deg,#eee,#ddd);display:flex;align-items:center;justify-content:center;font-weight:700}
+
+    /* Footer */
+    footer{background:#fff;padding:24px 0;border-top:1px solid rgba(0,0,0,0.04)}
+    .socials a{margin-right:12px;color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .why{grid-template-columns:1fr}
+      .cards{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:620px){
+      nav ul{display:none}
+      .nav{padding:12px 0}
+      .cards{grid-template-columns:1fr}
+      .hero h2{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <div class="brand">
+          <div class="logo">BB</div>
+          <div>
+            <h1>BudgetBooks @ UJ</h1>
+            <div style="font-size:12px;color:var(--muted)">Affordable Textbooks for Every UJ Student</div>
+          </div>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a class="button" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="container hero">
+      <div>
+        <h2>Affordable Textbooks for Every UJ Student</h2>
+        <p>Buy, sell, or exchange your university books at student-friendly prices. BudgetBooks @ UJ makes studying affordable and sustainable.</p>
+        <div class="cta">
+          <a class="primary" href="#services">Explore Books</a>
+          <a class="ghost" href="#contact">Sell Your Book</a>
+        </div>
+        <div style="margin-top:24px;color:var(--muted);font-size:14px">Quick links: <a href="#services">Buy</a> • <a href="#services">Sell</a> • <a href="#services">Exchange</a></div>
+      </div>
+      <div class="hero-card">
+        <!-- Replace the SVG below with your photo or an image URL -->
+        <img src="/mnt/data/A_website_homepage_for_\"BudgetBooks_@_UJ\"_is_displ.png" alt="Student reading a textbook" />
+      </div>
+    </section>
+
+    <section id="services" class="container">
+      <h2 style="font-family:'Poppins',sans-serif;margin-bottom:18px">Our Services</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="icon">📚</div>
+          <h3>Buy Textbooks</h3>
+          <p>Find affordable used textbooks listed by fellow UJ students. Filter by module, year, and condition.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon">💸</div>
+          <h3>Sell Textbooks</h3>
+          <p>List your books for free and reach other students. Quick cash and reduced waste.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon">🔁</div>
+          <h3>Book Exchange</h3>
+          <p>Swap books with classmates — perfect for students who need temporary access for a semester.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" style="padding-top:10px;padding-bottom:10px">
+      <div class="why">
+        <div>
+          <h3 style="font-family:'Poppins',sans-serif">Why Choose Us?</h3>
+          <ul>
+            <li><div class="dot">1</div><div><strong>Student prices only</strong><div style="color:var(--muted);font-size:14px">We keep costs low and transparent.</div></div></li>
+            <li><div class="dot">2</div><div><strong>Sustainable & eco-friendly</strong><div style="color:var(--muted);font-size:14px">Reduce waste by reusing textbooks.</div></div></li>
+            <li><div class="dot">3</div><div><strong>Built by UJ students</strong><div style="color:var(--muted);font-size:14px">We understand the campus needs and pricing.</div></div></li>
+          </ul>
+        </div>
+        <div style="text-align:center">
+          <div style="background:linear-gradient(180deg,#fff, #fff);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.04)">
+            <img src="https://via.placeholder.com/260x160.png?text=Infographic+placeholder" alt="infographic" style="max-width:100%;border-radius:8px;display:block;margin:0 auto 12px" />
+            <div style="font-size:14px;color:var(--muted)">How it works: List → Meet → Trade</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container" style="padding-top:30px;padding-bottom:40px">
+      <h2 style="font-family:'Poppins',sans-serif;margin-bottom:18px">About the Founder</h2>
+      <div class="about">
+        <div class="avatar">KB</div>
+        <div>
+          <p style="margin-top:0;color:var(--muted)">BudgetBooks @ UJ was founded by a UJ student who experienced the financial pressure of textbook costs. The platform aims to help peers save money and reuse resources across campus.</p>
+          <p style="margin:0"><strong>Email:</strong> <a href="mailto:budgetbooksuj@gmail.com">budgetbooksuj@gmail.com</a></p>
+          <p style="margin:6px 0 0"><strong>Instagram:</strong> <a href="https://instagram.com/BudgetBooksUJ" target="_blank">@BudgetBooksUJ</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container" style="padding-bottom:60px">
+      <h3 style="font-family:'Poppins',sans-serif">Get in touch</h3>
+      <p style="color:var(--muted)">Want to list a book or partner with us? Email or message on WhatsApp.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="primary" href="mailto:budgetbooksuj@gmail.com" style="background:var(--orange);color:white;padding:12px 16px;border-radius:8px;display:inline-block">Email Us</a>
+        <a class="ghost" href="https://wa.me/270670000000" style="padding:12px 16px;border-radius:8px;border:1px solid rgba(0,0,0,0.08);display:inline-block">WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div style="font-size:14px;color:var(--muted)">© BudgetBooks @ UJ — Built for the PoE</div>
+      <div class="socials"><a href="#">Instagram</a> <a href="#">Facebook</a></div>
+    </div>
+  </footer>
+
+</body>
+</html>
